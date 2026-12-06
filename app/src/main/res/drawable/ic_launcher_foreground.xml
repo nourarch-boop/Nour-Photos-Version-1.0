@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Camera Lens / Nour Aperture Emblem -->
+    <path android:fillColor="#E2E5E7" android:pathData="M54,22 A32,32 0 1,0 54,86 A32,32 0 1,0 54,22 Z" />
+    <path android:fillColor="#16181A" android:pathData="M54,27 A27,27 0 1,0 54,81 A27,27 0 1,0 54,27 Z" />
+    <path android:fillColor="#378EF0" android:pathData="M54,37 A17,17 0 1,0 54,71 A17,17 0 1,0 54,37 Z" />
+    <path android:fillColor="#2EE59D" android:pathData="M65,36 A4,4 0 1,0 65,44 A4,4 0 1,0 65,36 Z" />
+</vector>
